@@ -1,4 +1,4 @@
-"""LateAgain — writes the entry text to /output/entry.txt."""
+"""LateAgain — writes the entry text (a short, send-ready late excuse) to /output/entry.txt."""
 
 import os
 
